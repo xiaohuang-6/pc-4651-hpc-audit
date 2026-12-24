@@ -1,0 +1,20 @@
+{
+  "problem": "PC-4651",
+  "files": {
+    "README.md": "42661415329a42bd683443c4dd9c1c7bfb3eb333e9696f8e2ba8837ee013daf3",
+    "check_output.txt": "2dc45e8c2d5ff7cce7d0c0748bfd7576eedabf49335b83beed85f436545b485e",
+    "log.md": "a9fd5c01e85b047aac4d726972cdf82771db04358a51fcb472bb4b0fd1fa24dd",
+    "proof.md": "70f7911323fac11122df37960463d97e40f7e60710d858de3a94daf5deeba270",
+    "summary.json": "f3d48f2455fb93aed484f281eb6b8e8bf33a7301bad192c920e0eb844194b79f",
+    "verify.py": "64395f2201004ec69a85f901d35bc3a3930f441498fafcd5044e58b55d1402b3",
+    "verify.sh": "a6fd55b65fc989dd1c5f5572ee3eea5b6b39d5e2780c192de68383ef19e636aa",
+    "data/manifest.json": "259d886f15244c07ad92122fe222a5627af3bebe561133da79430c991e3fd9ff",
+    "data/problem.json.gz": "b989fd5f63b0e6d233a359c697f5145e13e99d955c64184e50a517fff5795361",
+    "data/results_0.json.gz": "bf50b6fba6419364e55ea9fd23a20487decb98c63454dd4b2e12c1fab185c0e0",
+    "data/results_1.json.gz": "a3f64e2f8b6a0d527b7358fdff9abe07fb215239cad36fbd3d4b89ede518d308",
+    "data/results_2.json.gz": "8de9a3d4aa97ee965dcb2bf6e386e6c5a6524dd67f54ad94cd20268059160bad",
+    "data/results_3.json.gz": "8d71577309466387571dfff48ba9f487d047ffa05144ea932bf0a5fe1be55e43",
+    "data/solve.cpp.gz": "343bf273cc2797252ef26ce90792df757f3917c28799c333538280ce22e7b954",
+    "trace/events.jsonl": "11e39eefdc31abf9fe899cdeaddbe12d877a6d0b01ca00f0c0971aa97629f90e"
+  }
+}

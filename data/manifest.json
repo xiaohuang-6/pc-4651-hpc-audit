@@ -1,0 +1,41 @@
+{
+  "problem": "PC-4651",
+  "files": {
+    "problem.json.gz": {
+      "gz_sha256": "b989fd5f63b0e6d233a359c697f5145e13e99d955c64184e50a517fff5795361",
+      "gz_bytes": 1019,
+      "raw_sha256": "232f180857d62e3e8117d01b09ddd07ee4bbb213550b0ca89a38c6c9d7921774",
+      "raw_bytes": 2172
+    },
+    "solve.cpp.gz": {
+      "gz_sha256": "343bf273cc2797252ef26ce90792df757f3917c28799c333538280ce22e7b954",
+      "gz_bytes": 2995,
+      "raw_sha256": "e3d31828b8fff9238f5150febd5f29c07e785266803416ffdc8cb4bb9fab2346",
+      "raw_bytes": 6668
+    },
+    "results_0.json.gz": {
+      "gz_sha256": "bf50b6fba6419364e55ea9fd23a20487decb98c63454dd4b2e12c1fab185c0e0",
+      "gz_bytes": 2955135,
+      "raw_sha256": "5ec56a881f0d0db92d00c6d4a86217bd9d79b1a478c3926593c391acbea3d00e",
+      "raw_bytes": 7258032
+    },
+    "results_1.json.gz": {
+      "gz_sha256": "a3f64e2f8b6a0d527b7358fdff9abe07fb215239cad36fbd3d4b89ede518d308",
+      "gz_bytes": 2954969,
+      "raw_sha256": "2bac8af4944a9179438c889a68126858b40f9a3159866ce39edd03d5fb549059",
+      "raw_bytes": 7254791
+    },
+    "results_2.json.gz": {
+      "gz_sha256": "8de9a3d4aa97ee965dcb2bf6e386e6c5a6524dd67f54ad94cd20268059160bad",
+      "gz_bytes": 2952303,
+      "raw_sha256": "dca7ce31c66b28a530f8e699d39c803d329380b3fa9f5fb928e706fb97ab480d",
+      "raw_bytes": 7250997
+    },
+    "results_3.json.gz": {
+      "gz_sha256": "8d71577309466387571dfff48ba9f487d047ffa05144ea932bf0a5fe1be55e43",
+      "gz_bytes": 2946959,
+      "raw_sha256": "8cac1a246b2d1b435b4580abae45399d9a124c21da9307348c3ea80010abaab3",
+      "raw_bytes": 7247820
+    }
+  }
+}
